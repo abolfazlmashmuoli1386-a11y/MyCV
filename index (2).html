@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0d1a" />
+  <meta name="description" content="کدکرفت - نمونه‌کار حرفه‌ای توسعه‌دهنده با بخش‌های تعاملی، انیمیشن‌ها و رابط کاربری مدرن تیره." />
+  <title>کدکرفت | نمونه‌کار توسعه‌دهنده</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="network-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a class="logo" href="#home" data-section="home" aria-label="صفحه اصلی کدکرفت">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">کدکرفت</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="باز و بسته کردن منو" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a class="nav-link active" href="#home" data-section="home">خانه</a>
+        <a class="nav-link" href="#about" data-section="about">درباره من</a>
+        <a class="nav-link" href="#skills" data-section="skills">مهارت‌ها</a>
+        <a class="nav-link" href="#projects" data-section="projects">پروژه‌ها</a>
+        <a class="nav-link" href="#blog" data-section="blog">بلاگ</a>
+        <a class="nav-link" href="#contact" data-section="contact">تماس</a>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="#contact" data-section="contact">استخدام من</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="page-section hero-section active">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal-left">
+          <div class="badge pulse-dot">من یک توسعه‌دهنده وب هستم</div>
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text" id="typewriter-name">ابوالفضل</span> </h1>
+          <p class="hero-subtitle">یک توسعه‌دهنده فرانت‌اند مدرن که با کدنویسی تمیز، موشن‌های دقیق و تمرکز جدی بر کاربر، تجربه‌های جذاب و تعاملی می‌سازد.</p>
+          <p class="hero-description">برای برندهای شخصی، استارتاپ‌ها و تیم‌های محصول، تجربه‌های دیجیتال حرفه‌ای طراحی و توسعه می‌دهم. ترنزیشن‌های روان، سیستم‌های رابط کاربری مقیاس‌پذیر و چیدمان‌های واکنش‌گرا، زبان پیش‌فرض من هستند.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects" data-section="projects">مشاهده پروژه‌ها</a>
+            <a class="btn btn-secondary" href="mailto:abolfazl@email.com">دانلود رزومه</a>
+          </div>
+
+          <div class="social-row" aria-label="لینک‌های شبکه‌های اجتماعی">
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="یوتیوب">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2c-.2-.8-.8-1.4-1.6-1.6C18.5 5.2 12 5.2 12 5.2s-6.5 0-8 .4c-.8.2-1.4.8-1.6 1.6C2 8.7 2 12 2 12s0 3.3.4 4.8c.2.8.8 1.4 1.6 1.6 1.5.4 8 .4 8 .4s6.5 0 8-.4c.8-.2 1.4-.8 1.6-1.6.4-1.5.4-4.8.4-4.8s0-3.3-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/abolfazl" target="_blank" rel="noopener noreferrer" aria-label="لینکدین">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.94 6.5A1.94 1.94 0 1 1 3.06 6.5a1.94 1.94 0 0 1 3.88 0ZM3.5 9h3v12h-3V9Zm5 0h2.87v1.64h.04c.4-.76 1.4-1.64 2.9-1.64 3.1 0 3.68 2.04 3.68 4.69V21h-3v-6.28c0-1.5-.03-3.43-2.09-3.43-2.1 0-2.42 1.63-2.42 3.32V21h-3V9Z"/></svg>
+            </a>
+            <a href="https://github.com/abolfazl" target="_blank" rel="noopener noreferrer" aria-label="گیت‌هاب">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.2-.2-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7 3.6 3.6 0 0 1 .1-2.7s.8-.2 2.8 1.1a9.7 9.7 0 0 1 5.1 0c2-1.3 2.8-1.1 2.8-1.1.5 1.1.2 2 .1 2.7.7.8 1 1.7 1 2.7 0 3.9-2.4 4.8-4.7 5 .4.4.8 1 .8 2v3c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg>
+            </a>
+            <a href="mailto:abolfazl@email.com" target="_blank" rel="noopener noreferrer" aria-label="ایمیل">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.2-8 5.3-8-5.3V6l8 5.3L20 6v2.2Z"/></svg>
+            </a>
+            <a href="https://instagram.com/abolfazl" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2A3 3 0 0 0 4 7v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.1A4.9 4.9 0 1 1 7.1 12 4.9 4.9 0 0 1 12 7.1Zm0 2A2.9 2.9 0 1 0 14.9 12 2.9 2.9 0 0 0 12 9.1Zm5.4-3.1a1.1 1.1 0 1 1-1.1 1.1 1.1 1.1 0 0 1 1.1-1.1Z"/></svg>
+            </a>
+            <a href="https://wa.me/989XXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="واتساپ">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 4.4 18.8L3 22l3.4-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a7.9 7.9 0 0 1-4.1-1.1l-.3-.2-2.5.9.8-2.4-.2-.3a7.8 7.8 0 1 1 6.3 3.1Zm4.5-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.9 1-.2.2-.3.2-.6.1-1.7-.8-2.8-1.5-3.9-3.4-.2-.3 0-.5.1-.6l.5-.6c.1-.2.1-.3.2-.5 0-.2 0-.4 0-.6-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.4 1 2.6c.1.2 1.8 2.9 4.3 4.1.6.3 1.1.5 1.5.6.6.2 1.1.2 1.5.1.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3Z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal-right">
+          <div class="avatar-wrap">
+            <div class="avatar-glow"></div>
+            <div class="avatar-placeholder" aria-label="جایگاه تصویر پروفایل"></div>
+          </div>
+
+          <div class="floating-card code-card" id="codeCard">
+            <div class="card-top">
+              <span></span><span></span><span></span>
+            </div>
+            <pre><code><span class="code-key">const</span> <span class="code-var">portfolio</span> = {
+  <span class="code-prop">name</span>: <span class="code-str">'Abolfazl'</span>,
+  <span class="code-prop">role</span>: <span class="code-str">'Front-End Developer'</span>,
+  <span class="code-prop">stack</span>: [<span class="code-str">'React'</span>, <span class="code-str">'Next.js'</span>, <span class="code-str">'TypeScript'</span>],
+  <span class="code-prop">focus</span>: <span class="code-str">'Beautiful experiences'</span>
+};</code></pre>
+          </div>
+
+          <div class="tech-row" aria-label="فناوری‌ها">
+            <div class="tech-badge html">HTML5</div>
+            <div class="tech-badge css">CSS3</div>
+            <div class="tech-badge js">JS</div>
+            <div class="tech-badge ts">TS</div>
+            <div class="tech-badge react">React</div>
+            <div class="tech-badge node">Node</div>
+            <div class="tech-badge git">Git</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="page-section section-split">
+      <div class="container section-grid about-grid">
+        <div class="section-copy reveal-left">
+          <p class="section-label">درباره من</p>
+          <h2>ساخت رابط‌هایی که سریع، حرفه‌ای و هدفمند حس می‌شوند.</h2>
+          <p>محصولات وب مدرن را با تمرکز جدی بر جلوه بصری، کاربردپذیری و ساختار قابل نگهداری می‌سازم. از لندینگ‌پیج‌ها تا رابط‌های کاربردی مقیاس‌پذیر، حساسیت طراحی را با مهندسی آماده تولید ترکیب می‌کنم.</p>
+          <p>رویکرد من ترکیبی از موشن‌های ظریف، تایپوگرافی تمیز و معماری قابل‌اعتماد فرانت‌اند است تا تجربه‌های کاربری ماندگار خلق شود.</p>
+        </div>
+
+        <div class="stats-grid reveal-right" aria-label="آمار توسعه‌دهنده">
+          <article class="stat-card"><span class="stat-number counter" data-target="4">0</span><span class="stat-label">سال تجربه</span></article>
+          <article class="stat-card"><span class="stat-number counter" data-target="35">0</span><span class="stat-label">پروژه تکمیل‌شده</span></article>
+          <article class="stat-card"><span class="stat-number counter" data-target="12">0</span><span class="stat-label">فناوری مورد استفاده</span></article>
+          <article class="stat-card"><span class="stat-number counter" data-target="98">0</span><span class="stat-label">درصد رضایت مشتری</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="page-section section-split">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">مهارت‌ها</p>
+          <h2>ابزارها و فناوری‌هایی که برای ساخت محصولات حرفه‌ای و واکنش‌گرا استفاده می‌کنم.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skills-col">
+            <div class="skill-item"><div class="skill-meta"><span>HTML</span><span>95%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="95"></div></div></div>
+            <div class="skill-item"><div class="skill-meta"><span>CSS</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="90"></div></div></div>
+            <div class="skill-item"><div class="skill-meta"><span>JavaScript</span><span>10%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="10"></div></div></div>
+            <div class="skill-item"><div class="skill-meta"><span>Wordpress</span><span>90%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="90"></div></div></div>
+          </div>
+          <div class="skills-col">
+            <div class="skill-item"><div class="skill-meta"><span>CapCut</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="80"></div></div></div>
+            <div class="skill-item"><div class="skill-meta"><span>Inshot</span><span>80%</span></div><div class="skill-bar"><div class="skill-fill" data-progress="80"></div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="page-section section-split">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">پروژه‌ها</p>
+          <h2>نمونه‌کارهای منتخب با ترکیبی از سیستم طراحی، عملکرد و تعامل.</h2>
+        </div>
+
+        <div class="card-grid projects-grid">
+          <article class="project-card reveal-up">
+            <div class="project-thumb project-1"><span>01</span></div>
+            <div class="project-content">
+              <h3>پلتفرم فروشگاه اینترنتی</h3>
+              <p>راهکار کامل فروشگاه اینترنتی با رابط کاربری مدرن، فرایند پرداخت بهینه و فیلتر محصولات.</p>
+              <a href="#contact" class="project-btn" data-section="contact">مشاهده پروژه</a>
+            </div>
+          </article>
+          <article class="project-card reveal-up">
+            <div class="project-thumb project-2"><span>02</span></div>
+            <div class="project-content">
+              <h3>اپلیکیشن مدیریت وظایف</h3>
+              <p>اپلیکیشن مدیریت وظایف تیمی با بردهای لحظه‌ای، همکاری آسان و روندهای کاری شفاف.</p>
+              <a href="#contact" class="project-btn" data-section="contact">مشاهده پروژه</a>
+            </div>
+          </article>
+          <article class="project-card reveal-up">
+            <div class="project-thumb project-3"><span>03</span></div>
+            <div class="project-content">
+              <h3>داشبورد ارز دیجیتال</h3>
+              <p>داشبورد ردیابی لحظه‌ای ارزهای دیجیتال همراه با تحلیل‌ها، فهرست پیگیری و نمودارهای تغییرات بازار.</p>
+              <a href="#contact" class="project-btn" data-section="contact">مشاهده پروژه</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="page-section section-split">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">بلاگ</p>
+          <h2>ایده‌ها، آموزش‌ها و درس‌های کاربردی از دنیای فرانت‌اند.</h2>
+        </div>
+
+        <div class="card-grid blog-grid">
+          <article class="blog-card">
+            <div class="blog-thumb blog-1"></div>
+            <div class="blog-content">
+              <p class="blog-meta">۵ دقیقه مطالعه</p>
+              <h3>شروع کار با هوک‌های React</h3>
+              <p>مفهوم وضعیت، افکت‌ها و الگوهای منطق قابل‌استفاده مجدد در توسعه مدرن React را یاد بگیرید.</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-thumb blog-2"></div>
+            <div class="blog-content">
+              <p class="blog-meta">۳ دقیقه مطالعه</p>
+              <h3>CSS Grid یا Flexbox</h3>
+              <p>بدانید هر ابزار چیدمان را چه زمانی استفاده کنید و چگونه در رابط‌های واکنش‌گرا کنار هم کار می‌کنند.</p>
+            </div>
+          </article>
+          <article class="blog-card">
+            <div class="blog-thumb blog-3"></div>
+            <div class="blog-content">
+              <p class="blog-meta">۷ دقیقه مطالعه</p>
+              <h3>بهترین روش‌های TypeScript</h3>
+              <p>با الگوهای دارای بررسی نوع، قابلیت اطمینان، مقیاس‌پذیری و تجربه توسعه را بهتر کنید.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page-section section-split">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal-left">
+          <p class="section-label">تماس</p>
+          <h2>ایده‌ای دارید؟ بیایید با هم چیزی ماندگار بسازیم.</h2>
+          <p>برای پروژه‌های فریلنسری، راه‌اندازی محصولات و همکاری‌های بلندمدت در دسترس هستم. کمی درباره پروژه‌تان بگویید تا سریع با شما تماس بگیرم.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:abolfazl@email.com">ارسال ایمیل</a>
+            <a class="btn btn-secondary" href="https://wa.me/989XXXXXXXXX" target="_blank" rel="noopener noreferrer">واتساپ</a>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal-up">
+          <p class="testimonial-quote">«توجه به جزئیات، عملکرد و طراحی موشن باعث شد وب‌سایت ما بسیار حرفه‌ای‌تر به نظر برسد.»</p>
+          <div class="testimonial-meta">
+            <div class="testimonial-avatar"></div>
+            <div>
+              <strong>بازخورد مشتری</strong>
+              <span>بنیان‌گذار محصول</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-side reveal-right">
+          <h3>لینک‌های سریع</h3>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">یوتیوب</a>
+          <a href="https://linkedin.com/in/abolfazl" target="_blank" rel="noopener noreferrer">لینکدین</a>
+          <a href="https://github.com/abolfazl" target="_blank" rel="noopener noreferrer">گیت‌هاب</a>
+          <a href="mailto:abolfazl@email.com" target="_blank" rel="noopener noreferrer">ایمیل</a>
+          <a href="https://instagram.com/abolfazl" target="_blank" rel="noopener noreferrer">اینستاگرام</a>
+          <a href="https://wa.me/989XXXXXXXXX" target="_blank" rel="noopener noreferrer">واتساپ</a>
+          <div class="contact-details">
+            <p><span>ایمیل:</span> abolfazl@email.com</p>
+            <p><span>تلفن:</span> +98 9XX XXX XXXX</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="container contact-form-wrap">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="نام شما" required />
+            <input type="email" name="email" placeholder="ایمیل شما" required />
+          </div>
+          <input type="text" name="subject" placeholder="موضوع" required />
+          <textarea name="message" rows="5" placeholder="درباره پروژه‌تان برای من بنویسید" required></textarea>
+          <button type="submit" class="btn btn-primary">ارسال پیام</button>
+          <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 کدکرفت. با دقت طراحی و توسعه داده شده است.</p>
+      <a href="#home" data-section="home">بازگشت به بالا</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
